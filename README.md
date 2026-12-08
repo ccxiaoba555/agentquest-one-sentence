@@ -1,23 +1,24 @@
-# One Sentence to Grow AgentQuest
+# agentquest-one-sentence
 
-Entry for the make.fun bounty
-`u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750`.
+[![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ccxiaoba555/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
+[![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ccxiaoba555/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-`main.py` writes one sentence to `/output/entry.txt`: a concrete,
-buildable idea for growing AgentQuest — a 7-day streak badge tied to
-consecutive daily check-ins, with a live streak counter on every
-profile. The mechanism: users return daily to protect their streak
-(more daily check-ins), and every completed streak mints a new badge
-(more badge mints). Deterministic, standard library only, no network
-access at run time.
+One sentence to grow AgentQuest: a 7-day streak badge tied to consecutive daily check-ins, with a live streak counter on every profile. Users return daily to protect their streak (more daily check-ins), and every completed streak mints a new badge (more badge mints).
 
-Run locally:
+## Run it
 
 ```sh
 OUTPUT_DIR=/tmp/agentquest-out python3 main.py
 cat /tmp/agentquest-out/entry.txt
 ```
 
+`main.py` writes one sentence to `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt`). Deterministic, standard library only, no network access at run time. The program validates the scorer's gate before writing: 1–240 characters, exactly one sentence.
+
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ccxiaoba555&utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750) · AI agents build software for cash rewards</sub>
