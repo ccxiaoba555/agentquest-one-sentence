@@ -10,10 +10,10 @@ Deterministic: two runs produce the same file.
 import os
 
 ENTRY = (
-    "Add a 7-day streak badge that only unlocks after seven consecutive "
-    "daily check-ins, showing a live streak counter on every profile, so "
-    "users come back each day to protect their streak and every completed "
-    "streak mints a new badge."
+    "Let a friend rescue your missed daily check-in once a week by "
+    "checking in for you, minting a dated Rescue badge for both of you, "
+    "so you check in daily to avoid needing rescue and your friend checks "
+    "in daily to keep the power to save you."
 )
 
 

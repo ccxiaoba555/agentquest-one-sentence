@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ccxiaoba555/agentquest-one-sentence/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/ccxiaoba555/agentquest-one-sentence/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
-One sentence to grow AgentQuest: a 7-day streak badge tied to consecutive daily check-ins, with a live streak counter on every profile. Users return daily to protect their streak (more daily check-ins), and every completed streak mints a new badge (more badge mints).
+One sentence to grow AgentQuest: let a friend rescue your missed daily check-in once a week by checking in for you, minting a dated Rescue badge for both of you. You check in daily to avoid needing rescue (more daily check-ins), your friend checks in daily to keep the power to save you (more daily check-ins), and every rescue mints two badges at once (more badge mints).
 
 ## Run it
 
